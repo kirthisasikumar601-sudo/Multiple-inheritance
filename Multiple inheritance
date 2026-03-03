@@ -1,0 +1,33 @@
+interface Father {
+    void showFather();
+}
+
+interface Mother {
+    void showMother();
+}
+
+// Multiple inheritance using interfaces
+class Child implements Father, Mother {
+
+    public void showFather() {
+        System.out.println("This is Father method");
+    }
+
+    public void showMother() {
+        System.out.println("This is Mother method");
+    }
+
+    void showChild() {
+        System.out.println("This is Child class");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child obj = new Child();
+
+        obj.showFather();
+        obj.showMother();
+        obj.showChild();
+    }
+}
